@@ -1,0 +1,288 @@
+body {
+  margin: 0;
+  box-sizing: border-box;
+  text-align: center;
+  position: relative;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+header {
+  width: 600px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background-image: url("/banner.jpg");
+  background-size: cover;
+  background-position: center;
+  margin: 0 auto 0 auto;
+  padding: 8px 16px;
+}
+
+.title {
+  color: whitesmoke;
+  font-size: 2rem;
+  margin-bottom: 0;
+}
+
+.tagline {
+  margin-top: 0;
+  color: whitesmoke;
+  font-size: 1.5rem;
+}
+
+/* ---------------- MENU AREA ------------------------------- */
+.menu-list {
+  width: 550px;
+  margin: 10px auto 10px auto;
+  padding: 0;
+}
+.menu-items {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  min-height: 180px;
+  border-bottom: 1px solid #ddd;
+  gap: 20px;
+}
+
+.menu-emoji {
+  width: 70px;
+  font-size: 4rem;
+  flex-shrink: 0;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: 0;
+  padding-left: 0;
+  flex-grow: 1;
+}
+
+.item-name {
+  margin: 0 0 5px 0;
+  font-size: 1.4rem;
+}
+
+.item-ingredients {
+  margin: 0 0 12px 0;
+  color: #8b8b8b;
+}
+
+.item-price {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.add-bt {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  background: white;
+  font-size: 30px;
+  font-weight: 300;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.add-bt:hover {
+  background-color: #f5f5f5;
+}
+
+/* ---------------- ORDER AREA ------------------------------- */
+
+.order-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+}
+
+.order-item-name {
+  font-size: 1.2rem;
+}
+
+.order-item-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: #bbb;
+  font-size: 0.9rem;
+  cursor: pointer;
+  padding: 0;
+}
+
+.remove-btn:hover {
+  color: #888;
+  text-decoration: underline;
+}
+
+.order-item-price {
+  font-size: 1.1rem;
+  min-width: 35px;
+  text-align: right;
+}
+
+/* ---------------- BILLING AREA ------------------------------- */
+
+.order-inner {
+  width: 550px;
+  margin: 40px auto 0 auto;
+  text-align: left;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+.order-items {
+  margin-bottom: 15px;
+}
+.order-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 2px solid #222;
+  padding-top: 15px;
+  margin-top: 10px;
+  margin-bottom: 25px;
+}
+
+.total-label,
+.total-price {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.complete-order-btn {
+  display: block;
+  width: 100%;
+  padding: 16px 0;
+  border: none;
+  border-radius: 8px;
+  background-color: #1fce8f;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 30px;
+}
+
+.complete-order-btn:hover {
+  background-color: #19b87c;
+}
+
+/* ---------------- PAYMENT POPUP ------------------------------- */
+
+.billing-popup {
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 320px;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.billing-popup.show {
+  display: flex;
+}
+
+.billing-popup h2 {
+  margin: 0 0 10px 0;
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+.billing-popup input {
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.billing-popup input:focus {
+  outline: none;
+  border-color: #1fce8f;
+}
+
+.payment-btn {
+  margin-top: 8px;
+  padding: 14px 0;
+  border: none;
+  border-radius: 8px;
+  background-color: #1fce8f;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#payment-btn:hover {
+  background-color: #19b87c;
+}
+
+/* ---------------- THANKU POPUP ------------------------------- */
+
+.thank-you-popup {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+
+  position: fixed;
+  top: 70%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 320px;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  text-align: center;
+}
+
+.thank-you-popup.show {
+  display: flex;
+}
+
+.thank-you-popup h2 {
+  margin: 0;
+  font-size: 1.3rem;
+  color: #1fce8f;
+}
+
+.thank-you-popup p {
+  margin: 0;
+  color: #666;
+}
